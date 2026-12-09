@@ -8,7 +8,6 @@ I build software that makes messy information easier to work with, whether it co
 
 <p>
   <a href="https://lancegaerlan.pages.dev/"><img src="./assets/open-portfolio.png" width="140" alt="Open portfolio"></a>
-  <a href="https://www.linkedin.com/in/lance-gaerlan-387a1139a/"><img src="./assets/linkedin.png" width="120" alt="LinkedIn"></a>
 </p>
 
 ## How I build
